@@ -5,8 +5,12 @@
 }
 
 .cards-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-image: url(/img/dirk-lach-fSgF4pEQEY8-unsplash.jpg);
     background-size: cover;
+    background-position: center;
 }
 
 .top-bar {
@@ -76,7 +80,6 @@
 html, body {
     margin: 0;
     padding: 0;
-    overflow: hidden;
 }
 
 .landing-grid {
@@ -88,7 +91,7 @@ html, body {
     'a1 .  s2 .  a2'
     'ft ft ft ft ft';
     height: 100vh;
-    width: 100vw;
+    width: 100%;
     grid-template-columns: 20% 20% 20% 20% 20%;
     grid-template-rows: 20% 20% 20% 20% 20%;
     background-size: cover;
@@ -161,7 +164,7 @@ nav a:hover, nav a.active {
     border-radius: 40px;
     align-content: center;
     align-items: center;
-    background-color: rgba(205, 75, 172, 0.8);
+    background-color: rgba(205, 75, 172, 0.9);
     margin: 20px;
     padding: 20px;
 }
@@ -183,20 +186,45 @@ nav a:hover, nav a.active {
     margin: 15px;
 }
 
+#section2 a {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: x-large;
+    color: #1a1a1a;
+}
+
+#section2 a:hover {
+    font-size: xx-large;
+}
+
 footer {
     grid-area: ft;
     display: flex;
     text-align: center;
-    flex-direction: column;
+    align-items: center;
+    flex-direction: center;
     background-color: rgba(206, 199, 199, 0.8);
     border-radius: 100px;
-    padding: 20px 20px;
-    margin: 10px 10px 0px 10px
+    padding: 20px;
+    margin: 10px;
+    height: 100px;
+    width: calc(100% - 20px);
+}
+
+footer ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    width: 100%;
 }
 
 .gear-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-image: url(/img/jonathan-burger-CmROD0mD_yA-unsplash.jpg);
     background-size: cover;
+    background-position: center;
 }
 
 .gear-container {
@@ -205,13 +233,12 @@ footer {
     align-items: stretch;
     flex-wrap: wrap;
     gap: 150px;
-    padding: 40px;
 }
 
 .gear-box {
-    background-color: rgba(229, 97, 196, 0.8);
+    background-color: rgba(229, 97, 196, 0.9);
     border-radius: 30px;
-    padding: 30px;
+    padding: 20px;
     width: 400px;   
 }
 
@@ -230,4 +257,19 @@ footer {
 
 .gear-box li {
     margin-bottom: 15px;
+}
+
+.skor {
+    height: 300px;
+    width: auto;
+    position: absolute;
+    padding: 10px;
+}
+
+.sele {
+    height: 200px;
+    width: auto;
+    position: absolute;
+    padding: 10px 500px 10px 0px;
+    margin: 280px 10px 10px 10px;
 }
